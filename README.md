@@ -233,4 +233,4 @@ experiment without matrices, before assembling the full switch matrix.
 
 ## Ліцензія та походження
 
-Оригінальні авторські матеріали spanda, на які автори мають права, поширюються під **ВОЛЬНІСТЮ** ([LICENSE](LICENSE)). Сторонні datasheets, firmware, SDK, залежності, бібліотеки та інші запозичені матеріали зберігають власні ліцензії й notices. Повне пояснення меж і переваг: [LICENSE.uk.md](LICENSE.uk.md) та [загальна політика ВОЛЬНОСТІ](https://github.com/juv4uk/pravda/blob/master/VOLNOST-POLICY.md).
+Оригінальні авторські матеріали spanda, на які автори мають права, поширюються під **ВОЛЬНІСТЮ** ([LICENSE](LICENSE)). Сторонні datasheets, firmware, SDK, залежності, бібліотеки та інші запозичені матеріали зберігають власні ліцензії й notices. Повне пояснення меж і переваг: [LICENSE.uk.md](LICENSE.uk.md) та [загальна політика ВОЛЬНОСТІ](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
