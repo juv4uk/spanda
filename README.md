@@ -230,3 +230,8 @@ the Tang Primer 25K. FPGA-controlled switch-matrix architecture — see
 
 First practical step per the original conversation: a simple RC+TL074
 experiment without matrices, before assembling the full switch matrix.
+
+
+## Ліцензія та походження
+
+Власні оригінальні матеріали spanda, права на які належать відповідним авторам, поширюються під [ВОЛЬНІСТЮ](LICENSE). Сторонні компоненти та матеріали виробників зберігають власні ліцензії й повідомлення. Докладно: [межа ліцензії](LICENSE.uk.md) та [загальна політика ВОЛЬНОСТІ](https://github.com/juv4uk/pravda/blob/master/VOLNOST-POLICY.md).
