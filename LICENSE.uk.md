@@ -2,7 +2,7 @@
 
 **Статус:** довідкове пояснення, не самостійна ліцензія й не юридична угода. Цей файл не надає прав сам по собі та не замінює кореневий LICENSE.
 
-**Єдина міжрепозиторна політика для агентів:** [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md). Цей локальний документ пояснює застосування у `spanda`, але не є окремим джерелом ліцензійних умов.
+**Єдина міжрепозиторна політика для агентів:** [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/pravda/blob/master/VOLNOST-POLICY.md). Цей локальний документ пояснює застосування у `spanda`, але не є окремим джерелом ліцензійних умов.
 
 **Єдине правило власника:** наша підтверджена оригінальна робота — під ВОЛЬНІСТЮ; чужа робота — під її власною ліцензією. Змішаний вміст треба розділяти за точним походженням.
 
@@ -66,4 +66,4 @@ LicenseRef-Volnist — користувацький SPDX LicenseRef для по�
 
 **Коротко: наше підтверджене авторське — ВОЛЬНІСТЬ; чуже — його ліцензія; змішане — розділити; невідоме — не перелiцензовувати.**
 
-Повна міжрепозиторна нормативна політика: [VOLNOST-POLICY.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md). Центральне джерело: [ecosystem/docs/policy/VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
+Повна міжрепозиторна нормативна політика: [VOLNOST-POLICY.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md). Центральне джерело: [ecosystem/docs/policy/VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/pravda/blob/master/VOLNOST-POLICY.md).
