@@ -9,7 +9,7 @@
 - Не домислюй окремих умов про продаж/комерційне розповсюдження, закриті похідні, субліцензування, атрибуцію, патентні права, гарантії, відповідальність, строк, територію, припинення чи сумісність. Не називай ВОЛЬНІСТЬ MIT/GPL/Apache, public domain, copyleft, OSI-approved або стандартним SPDX ID. `LicenseRef-Volnist` — custom SPDX LicenseRef, а не стандартний ID.
 - Архівні VEPL/HFL-чернетки не є чинними умовами. Не переносити їхні пропозиції в LICENSE або AGENTS.
 - Перед копіюванням, перенесенням чи релізом перевіряй provenance конкретного файла. Невідомі права — `NOT_VERIFIED` / `BLOCKED`; не припускай авторства за фактом розміщення в репозиторії й не змінюй чужі notices.
-- Повне пояснення та переваги: [VOLNOST-POLICY.md](https://github.com/juv4uk/pravda/blob/master/VOLNOST-POLICY.md). Міжрепозиторні межі авторства: [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/ecosystem/blob/master/docs/policy/VOLNOST-AND-AUTHORSHIP.md).
+- Повне пояснення та переваги: [VOLNOST-POLICY.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md). Міжрепозиторні межі авторства: [VOLNOST-AND-AUTHORSHIP.md](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
 
 
 <!-- SENS-DOMAIN-LADDER-2026-10-08:BEGIN -->
