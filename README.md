@@ -242,3 +242,5 @@ experiment without matrices, before assembling the full switch matrix.
 **Authorship.** The authored work in this repository is solely the work of AHAPXICT. The author does not permit belittling this contribution to science and technology, or attributing the work to a machine or to another person.
 
 Оригінальні авторські матеріали spanda, на які автори мають права, поширюються під **ВОЛЬНОСТЯМИ** ([LICENSE](LICENSE)). Сторонні datasheets, firmware, SDK, залежності, бібліотеки та інші запозичені матеріали зберігають власні ліцензії й notices. Повне пояснення меж і переваг: [LICENSE.uk.md](LICENSE.uk.md) та [загальна політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
+
+Історичні машинні записи авторства та співавторства в Git зафіксовані в [реєстрі корекцій атрибуції](https://github.com/juv4uk/pravda/blob/master/docs/AUTHORSHIP-CORRECTIONS-2026-12-23.md); ці записи не визнаються людським авторством.
