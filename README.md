@@ -19,6 +19,8 @@
 
 # spanda — Е-П танець (E-P Dance)
 
+**Автор · Author:** [AHAPXICT](https://github.com/juv4uk)
+
 `spanda` (स्पन्द) — назва репозиторію для проєкту, який власник назвав
 **"Е-П танець"** ("E-P Dance"): гібридний комп'ютер для симуляції
 всесвіту, задуманий і частково зібраний з 2026-06. Це не новий проєкт —
@@ -232,5 +234,9 @@ First practical step per the original conversation: a simple RC+TL074
 experiment without matrices, before assembling the full switch matrix.
 
 ## Ліцензія та походження
+
+**Авторство.** Авторська робота в цьому репозиторії є виключно роботою AHAPXICT. Автор не дозволяє применшувати його внесок у розвиток наук і технологій або приписувати його роботу машині чи іншій людині.
+
+**Authorship.** The authored work in this repository is solely the work of AHAPXICT. The author does not permit belittling this contribution to science and technology, or attributing the work to a machine or to another person.
 
 Оригінальні авторські матеріали spanda, на які автори мають права, поширюються під **ВОЛЬНОСТЯМИ** ([LICENSE](LICENSE)). Сторонні datasheets, firmware, SDK, залежності, бібліотеки та інші запозичені матеріали зберігають власні ліцензії й notices. Повне пояснення меж і переваг: [LICENSE.uk.md](LICENSE.uk.md) та [загальна політика ВОЛЬНОСТЕЙ](https://github.com/juv4uk/pravda/blob/master/docs/LICENSING-POLICY.md).
