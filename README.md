@@ -32,6 +32,12 @@
 Повна історія задуму — у [`docs/2026-06-12-e-p-dance-origin.md`](docs/2026-06-12-e-p-dance-origin.md).
 Цей README — стиснутий поточний стан.
 
+## Місце в екосистемі
+
+**Орган:** «Насіння й досліди» — проєкт досліджує обчислення на стику точних дробів, програмованої матриці ключів і аналогового кола.
+
+**Стики:** [SENS](https://github.com/juv4uk/sens) задає точні дроби `p/q`; FPGA перетворює їх на маску конфігурації матриці ключів; аналогова частина повертає виміряну напругу через АЦП до SENS для наближення дробом. Цей обмін утворює три рівноправні вершини, описані нижче.
+
 ## Рівноправний трикутник
 
 Три вершини, жодна не головна — кожна говорить своєю природною мовою:
@@ -144,6 +150,12 @@ name, and already-purchased hardware.
 
 Full origin story: [`docs/2026-06-12-e-p-dance-origin.md`](docs/2026-06-12-e-p-dance-origin.md).
 This README is the condensed current state.
+
+## Place in the ecosystem
+
+**Organ:** Seed and Experiments — the project studies computation at the intersection of exact fractions, a programmable switch matrix, and an analog circuit.
+
+**Interfaces:** [SENS](https://github.com/juv4uk/sens) supplies exact `p/q` fractions; the FPGA turns them into a switch-matrix configuration mask; the analog section returns measured voltage through the ADC to SENS for rational approximation. These connections form the three equal vertices described below.
 
 ### The equal triangle
 
